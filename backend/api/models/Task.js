@@ -10,8 +10,20 @@ module.exports = {
         {
             type:'ref',
             columnName:'userId'
+        },
+        createdAt:
+        {
+            type:'ref',
+            columnType:'datetime',
+            autoCreatedAt:true
+        },
+        updatedAt:
+        {
+            type:'ref',
+            columnType:'datetime',
+            autoUpdatedAt:true
         }
     },
-    timestamps:true
+    timestamps:false
 
 };

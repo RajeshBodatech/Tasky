@@ -46,6 +46,18 @@ module.exports = {
       description: 'Securely hashed representation of the user\'s login password.',
       protect: true,
       example: '2$28a8eabna301089103-13948134nad'
+    },
+
+    createdAt: {
+      type: 'ref',
+      columnType: 'datetime',
+      autoCreatedAt: true
+    },
+
+    updatedAt: {
+      type: 'ref',
+      columnType: 'datetime',
+      autoUpdatedAt: true
     }
 
     // fullName: {
@@ -165,7 +177,9 @@ module.exports = {
     //  ╩ ╩╚═╝╚═╝╚═╝╚═╝╩╩ ╩ ╩ ╩╚═╝╝╚╝╚═╝
     // n/a
 
-  }
+  },
+
+  timestamps: false
 
 
 };

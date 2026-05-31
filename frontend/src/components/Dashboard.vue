@@ -39,7 +39,7 @@
             v-model="editTitle"
             class="edit-input"
           />
-          <span v-else>{{ task.title }}</span>
+          <span v-else>{{ task.title }} - {{ new Date(task.createdAt).toLocaleString() }}</span>
         </div>
         <div class="actions">
           <template v-if="editingId === task.id">
